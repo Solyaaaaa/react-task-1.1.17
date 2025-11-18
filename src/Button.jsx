@@ -1,4 +1,4 @@
-import styles from './Button.module.css';
+import styles from './Button.module.scss';
 
 export default function Button() {
   return <button className={styles.button}>Модульная кнопка</button>;
